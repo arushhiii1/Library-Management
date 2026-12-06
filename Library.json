@@ -1,0 +1,53 @@
+{
+    "book": [
+        {
+            "id": "B-044O",
+            "title": "me befor you",
+            "Author_name": "james",
+            "copies": 30,
+            "available_copies": 28,
+            "added_on": "2026-12-06 12:14:15"
+        },
+        {
+            "id": "B-SSXE",
+            "title": "three men in a boat",
+            "Author_name": "charles",
+            "copies": 20,
+            "available_copies": 19,
+            "added_on": "2026-12-06 12:15:43"
+        }
+    ],
+    "members": [
+        {
+            "user_id": "M-F3BF",
+            "name": "Arushi",
+            "age": "20",
+            "email": "arushi@gmail.com",
+            "Borrowed": [
+                {
+                    "book_id": "B-044O",
+                    "title": "me befor you",
+                    "borrow_on": "2026-12-06 14:53:56"
+                },
+                {
+                    "book_id": "B-SSXE",
+                    "title": "three men in a boat",
+                    "borrow_on": "2026-12-06 15:00:30"
+                }
+            ]
+        },
+        {
+            "user_id": "M-RHB3",
+            "name": "Sonam",
+            "age": 18,
+            "email": "sonam23@gmail.com",
+            "Borrowed": [
+                {
+                    "book_id": "B-044O",
+                    "title": "me befor you",
+                    "borrow_on": "2026-12-06 14:54:19"
+                }
+            ]
+        }
+    ]
+}
